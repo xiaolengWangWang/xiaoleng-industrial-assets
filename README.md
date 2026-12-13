@@ -5,6 +5,8 @@
 - [背景图](assets/backgrounds) · [设备图](assets/devices) · [人物立绘](assets/characters) · [待复核图片](assets/quarantine)
 - [历史版本原图与原始 ZIP](history)
 
+当前有 62 张独立设备图（对应 65 个设备 ID）、12 张人物立绘和 4 张背景图。设备图均为 1024×1024 透明 PNG。旧版图片可在[历史目录](history/v10.5.2/xiaoleng-industrial-assets/)查阅。
+
 ![工业背景原图](assets/backgrounds/cover_bg_industrial_16x9.jpg)
 
 相同字节的图片保留一份。[原始路径清单](manifest.json) 记录各版本曾使用的文件名与 SHA-256，[存储位置清单](locations.json) 将 SHA-256 对应到实际文件。图片尺寸、编码和画质均保留。点击图片可打开原件，或从 GitHub 的 **Code → Download ZIP** 下载整仓。
